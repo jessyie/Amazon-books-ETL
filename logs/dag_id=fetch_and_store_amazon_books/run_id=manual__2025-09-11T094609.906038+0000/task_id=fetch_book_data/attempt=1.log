@@ -1,0 +1,20 @@
+{"timestamp":"2025-09-11T09:46:12.778905","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-11T09:46:12.780278","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-11T09:46:13.175237Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:13.176754Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:13.178279Z","level":"info","event":"Current task name:fetch_book_data","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:13.179081Z","level":"info","event":"Dag name:fetch_and_store_amazon_books","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:13.181228Z","level":"info","event":"Fetching page 1: https://www.amazon.com/s?k=data+engineering+books&page=1","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:30.954881Z","level":"info","event":"Status code: 200","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:30.961301Z","level":"info","event":"Response length: 1614439","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:37.490381Z","level":"info","event":"Saved page 1 HTML for inspection","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:37.522728Z","level":"info","event":"Found 60 book containers using data-component-type","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:37.556487Z","level":"info","event":"Found 56 new books on page 1","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:37.557176Z","level":"info","event":"Total books so far: 56","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:39.557016Z","level":"info","event":"Final books collected: 50","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:39.608402Z","level":"info","event":"Books after deduplication: 50","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:39.662599","level":"info","event":"Done. Returned value was: 50","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-11T09:46:39.663314","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('0199382b-0ead-7962-bdb2-c351c837593f'), task_id='fetch_book_data', dag_id='fetch_and_store_amazon_books', run_id='manual__2025-09-11T09:46:09.906038+00:00', try_number=1, map_index=-1, hostname='4fbbcefed8ee', context_carrier={}, task=<Task(PythonOperator): fetch_book_data>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=1, start_date=datetime.datetime(2025, 9, 11, 9, 46, 11, 237495, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/fetch_and_store_amazon_books/runs/manual__2025-09-11T09%3A46%3A09.906038%2B00%3A00/tasks/fetch_book_data?try_number=1')","logger":"task"}
+{"timestamp":"2025-09-11T09:46:39.753736Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:39.754602Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-11T09:46:39.755593Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_book_data>","chan":"stdout","logger":"task"}
